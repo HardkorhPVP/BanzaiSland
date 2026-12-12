@@ -12,7 +12,9 @@ Settings: `/bsl`. Preview: `/bsl preview`. Status: `/bsl status`.
 
 > BanzaiSland is a GPLv3 fork of Island by Devin/subtlegrind. BanzaiSland is independently maintained and is not supported by the upstream Island author.
 
-Licence: GNU General Public License v3. Issues: https://github.com/HardkorhPVP/BanzaiSland/issues · Discord: https://discord.gg/sv2WNwk2WZ
+Licence: GNU General Public License v3. Issues: https://github.com/HardkorhPVP/BanzaiSland/issues · Discord: https://discord.gg/edwwzTbWBd
+
+Website: https://hardkorhpvp.cloud
 
 ### Install
 

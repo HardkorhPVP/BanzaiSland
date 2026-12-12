@@ -8,7 +8,8 @@
 
 ## Where
 
-- **Discord** - https://discord.gg/sv2WNwk2WZ - the *#support* channel for questions, *#bug-reports* for defects, *#feature-requests* for ideas (requests are welcome but not promised for a future release).
+- **Discord** - https://discord.gg/edwwzTbWBd - the *#support* channel for questions, *#bug-reports* for defects, *#feature-requests* for ideas (requests are welcome but not promised for a future release).
+- Website: https://hardkorhpvp.cloud
 - **Issue tracker** - `https://github.com/HardkorhPVP/BanzaiSland/issues` - for reproducible bugs with the details below.
 - **Addon page comments** (CurseForge / Wago) are read but Discord and the tracker are faster.
 
