@@ -108,11 +108,12 @@ function build() {
     totalBytes += buf.length;
   }
 
-  // the zip: git's own archive of the same tree (timestamps = commit time, so the same commit gives the same zip)
+  // the zip: git's own archive of the same tree. A sub-tree has no time of its own (git would stamp the current
+  // time), so the entries get the commit time: the same commit always gives the same zip.
   const zipName = `${FOLDER}-${version}.zip`;
   const zipPath = path.join(dist, zipName);
   fs.rmSync(zipPath, { force: true });
-  git(['archive', '--format=zip', `--prefix=${FOLDER}/`, '-o', zipPath, `HEAD:${ADDON_PATH}`]);
+  git(['archive', '--format=zip', `--mtime=${commitDate}`, `--prefix=${FOLDER}/`, '-o', zipPath, `HEAD:${ADDON_PATH}`]);
   const zipBuf = fs.readFileSync(zipPath);
   const zipSha = sha256(zipBuf);
   fs.writeFileSync(`${zipPath}.sha256`, `${zipSha}  ${zipName}\n`);
