@@ -1,3 +1,23 @@
+# BanzaiSland changelog
+
+## 1.1.0 - now included in BANZAI UI
+
+- BanzaiSland is now included in BANZAI UI (ElvUI 1.6.0 and EllesmereUI 1.2.0). This is the last standalone CurseForge release; later updates come with BANZAI UI.
+- One-time notice (once per account, dismissible, never in combat): "BanzaiSland is now included in BANZAI UI. If you use BANZAI UI, you can remove the standalone BanzaiSland from WowUp/CurseForge - your settings are kept." `/bsl notice` shows it again.
+- Settings unchanged: same saved variables (BanzaiSlandDB, BanzaiSlandCharDB).
+- The standalone download and BANZAI UI install the same `BanzaiSland` folder, so WowUp / CurseForge keep one copy (the last one installed). A second copy loaded under another folder name stays off for the session and says so once; an older copy replacing a newer one says so once at login.
+- `BanzaiSlandAPI.addonVersion`, `GetAddonVersion()` and `IsAddonVersionAtLeast()` give the addon version; `BanzaiSlandAPI.version` stays extension API version 1.
+- Interfaces 120107, 120105 (Retail 12.1.7 / 12.1.5) and 16001 (Forever 1.60.1). Website https://hardkorhpvp.cloud. Wago retired (no Wago ID).
+- Discord: https://discord.gg/edwwzTbWBd
+
+## 1.0.1
+
+- Retail 12.1.5 and Forever 1.60.1 from one source tree; final Retail 1.0.0 font system carried over unchanged.
+
+## 1.0.0
+
+- First public release (Retail).
+
 # Island changelog
 
 ## 3.7.0

@@ -46,7 +46,7 @@ Each character uses a **profile**. New characters share the **Default** profile;
 
 ## Retail and Forever
 
-1.0.1 declares Retail Interface 120105 and Forever Interface 16001. Retail shows its own activities: Renown, Warband, Great Vault, Mythic+, Delves, Dungeon Finder proposals and Talking Head cards. Forever shows only the activities its client provides. The complete font-synchronized package passed final real-client Forever validation.
+1.1.0 declares Retail Interfaces 120107 and 120105 and Forever Interface 16001. Retail shows its own activities: Renown, Warband, Great Vault, Mythic+, Delves, Dungeon Finder proposals and Talking Head cards. Forever shows only the activities its client provides. The complete font-synchronized package passed final real-client Forever validation.
 
 ## BANZAI UI
 

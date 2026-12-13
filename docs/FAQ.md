@@ -10,10 +10,13 @@ It is built on it. BanzaiSland is a GPLv3 fork of **Island** by Devin (subtlegri
 No. They do the same job. If both are enabled, BanzaiSland prints one line and stays off for the session. Pick one.
 
 **Do I need BANZAI UI?**
-No. BANZAI UI is optional. With BANZAI UI 1.3.8+ the BANZAI SLAND mark on the island becomes the one launcher for both.
+No. BanzaiSland runs on its own. With BANZAI UI 1.3.8+ the BANZAI SLAND mark on the island becomes the one launcher for both.
+
+**Is BanzaiSland part of BANZAI UI now?**
+Yes. BanzaiSland is now included in BANZAI UI (ElvUI 1.6.0 and EllesmereUI 1.2.0). If you use BANZAI UI, you can remove the standalone BanzaiSland from WowUp/CurseForge - your settings are kept. Both install the same `BanzaiSland` folder, so only one copy is ever on disk. 1.1.0 is the last standalone CurseForge release. If BanzaiSland disappears after you removed the standalone, update or reinstall BANZAI UI. [INSTALLATION.md](INSTALLATION.md#banzaisland-inside-banzai-ui)
 
 **Retail or Forever?**
-1.0.1 supports Retail 12.1.5 and Forever 1.60.1 with the same source/package. The complete package passed final real-client Forever validation; affected simulations passed on both clients. The published 1.0.0 release remains Retail-only.
+1.1.0 supports Retail 12.1.7 / 12.1.5 and Forever 1.60.1 with the same source/package. The 1.0.1 package passed final real-client Forever validation; 1.1.0 adds the BANZAI UI notice and version guard on top. The published 1.0.0 release remains Retail-only.
 
 **Which fonts can I choose?**
 Appearance › Display font: Automatic, BANZAI Default (Shojumaru at 105%, the default), Shojumaru, Ryujin Attack, Gang of Three, Osaka Sans, Sekaiwo, Xangda Shiny, Ninja Naruto and Information Font. Automatic uses BANZAI Default for fully supported strings and the Information Font otherwise; an alternate is drawn at its own size and falls back as a whole for strings it cannot show. The choice is independent of BANZAI UI's. [APPEARANCE.md](APPEARANCE.md#fonts)

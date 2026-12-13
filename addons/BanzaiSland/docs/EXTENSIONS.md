@@ -128,6 +128,8 @@ These limits are the first version, not the final one. Island plans to improve t
 
 `IslandAPI.version` is 1. `IslandAPI.IsReady()` returns true after world initialization/loading has completed and Island's renderer/settings exist. Registration may happen earlier; notifications then return `false, "not_ready"`. Establish fresh baselines instead of replaying startup events. Compatible duplicate registration returns the same handle; changing name/audience for an existing ID is rejected. A folder ID is a convention, not a security boundary between trusted addons.
 
+BanzaiSland: `BanzaiSlandAPI.version` stays this extension API version (1). From BanzaiSland 1.1.0 the addon's own release is `BanzaiSlandAPI.addonVersion` (for example `"1.1.0"`), also `BanzaiSlandAPI.GetAddonVersion()` and `BanzaiSlandAPI.IsAddonVersionAtLeast("1.1.0")`, flagged by `capabilities.addonVersion`. Check the flag before using them; 1.0.x does not have them.
+
 Metadata allows only apiVersion, name, audience (`forever`, `retail`, `both`) and the optional `features` and `settings` lists (see Features and Settings below). Folder IDs/local keys use ASCII letters, digits, underscore or hyphen, 1–64 bytes. Names are localized display text supplied by your addon, at most 64 bytes. Limit: 32 registrations per session. Unavailable audiences may register but cannot send notifications and are hidden from normal extension settings.
 
 ## Handle methods

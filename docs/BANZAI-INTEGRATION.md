@@ -1,6 +1,26 @@
 # BanzaiSland and BANZAI UI
 
-**BANZAI UI is optional.** BanzaiSland is complete on its own. If you also run BANZAI UI, the two are designed to sit together at the top centre of the screen as one identity.
+**BanzaiSland is now included in BANZAI UI** (ElvUI 1.6.0 and EllesmereUI 1.2.0): every BANZAI UI download carries the `BanzaiSland` folder. BanzaiSland still runs on its own without BANZAI UI. With BANZAI UI, the two are designed to sit together at the top centre of the screen as one identity.
+
+## Included in BANZAI UI (1.1.0)
+
+- **One folder.** BANZAI UI ships the unchanged `BanzaiSland` addon folder next to its own folders. The standalone download uses the same folder name, so WowUp / CurseForge keep one copy (whichever was installed or updated last). See [INSTALLATION.md](INSTALLATION.md#banzaisland-inside-banzai-ui).
+- **One-time notice.** Once per account, out of combat, a dismissible window says: "BanzaiSland is now included in BANZAI UI. If you use BANZAI UI, you can remove the standalone BanzaiSland from WowUp/CurseForge - your settings are kept." The dismissal is remembered in `BanzaiSlandDB.bundleNotice`; `/bsl notice` shows it again.
+- **Version guard.** A second BanzaiSland loaded in the same session (another folder name) stays off and says so in one chat line; the running copy publishes `BanzaiSlandLoaded = { addon, version }`. An older copy that replaced a newer one says so once at login (`BanzaiSlandDB.lastVersion`).
+- **Saved variables unchanged:** `BanzaiSlandDB`, `BanzaiSlandCharDB`.
+
+### For the BANZAI UI editions
+
+| Read | Gives |
+|---|---|
+| `BanzaiSlandAPI.addonVersion` | BanzaiSland's own version string, for example `"1.1.0"` (1.1.0 and later; `nil` on 1.0.x) |
+| `BanzaiSlandAPI.GetAddonVersion()` | the same, as a function |
+| `BanzaiSlandAPI.IsAddonVersionAtLeast("1.1.0")` | `true` when the running BanzaiSland is that version or newer (numeric compare; `-RC1`/`-dev` count as older) |
+| `BanzaiSlandAPI.capabilities.addonVersion` | `true` when the three above exist |
+| `BanzaiSlandAPI.version` | still the **extension API version, 1** - not the addon version. Extensions check `API.version ~= 1`, so it stays a number. |
+| `BanzaiSlandAPI.HostsBanzaiLauncher()` | unchanged launcher-host contract (below) |
+
+Vendor the folder from `dist/bundle/BanzaiSland/` of a local build (`node tools/build-bundle.js`) and check it against `dist/bundle/banzaisland-bundle-manifest.json` (every file with its SHA-256 and the source commit). Do not edit files inside the vendored folder; change BanzaiSland in its own repository and vendor again.
 
 ## The BANZAI SLAND launcher
 
@@ -31,7 +51,7 @@ The hand-over happens instantly, in either load order, with no polling - and not
 
 | | |
 |---|---|
-| BanzaiSland | 1.0.0 (the hand-over has been part of BanzaiSland since 0.2.1) |
+| BanzaiSland | 1.0.0 or newer (the hand-over has been part of BanzaiSland since 0.2.1); 1.1.0 is the copy included in BANZAI UI |
 | BANZAI UI | **1.3.8** or newer - BANZAI UI 1.4.0 is the matching release (older BANZAI UI still works: both launchers show, and you can turn its wordmark off in BANZAI › Appearance › BANZAI logo yourself) |
 
 ## Looks

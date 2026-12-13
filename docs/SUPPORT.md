@@ -11,7 +11,7 @@
 - **Discord** - https://discord.gg/edwwzTbWBd - the *#support* channel for questions, *#bug-reports* for defects, *#feature-requests* for ideas (requests are welcome but not promised for a future release).
 - Website: https://hardkorhpvp.cloud
 - **Issue tracker** - `https://github.com/HardkorhPVP/BanzaiSland/issues` - for reproducible bugs with the details below.
-- **Addon page comments** (CurseForge / Wago) are read but Discord and the tracker are faster.
+- **Addon page comments** (CurseForge, including the BANZAI UI pages) are read but Discord and the tracker are faster.
 
 **Please do not report BanzaiSland problems to the Island author.** BanzaiSland is an independent fork and is not supported upstream.
 
@@ -20,7 +20,7 @@
 | | |
 |---|---|
 | BanzaiSland version | `/bsl status` prints it |
-| Client | the game version and flavor (1.0.1: Retail 12.1.5 / Forever 1.60.1) |
+| Client | the game version and flavor (1.1.0: Retail 12.1.7 / 12.1.5, Forever 1.60.1) and whether BanzaiSland came with BANZAI UI or standalone |
 | Look | material, chassis, accent, display font (`/bsl status` prints these too) |
 | What happened | one or two sentences; what you expected instead |
 | How to see it again | steps, if you know them |

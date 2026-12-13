@@ -559,8 +559,16 @@ local function Status(r)
         ready=ready and I.built and ns.db~=nil and true or false,accepted=r.accepted,rejected=r.rejected,
         rateLimited=r.limited,featureDisabled=r.suppressed,lastReason=r.lastReason}
 end
-local API={version=1,capabilities={features=true,settings=true,art=true,persistentBubbles=true,progress=true,countdownBubbles=true,pauseCountdown=true}}
+local API={version=1,capabilities={features=true,settings=true,art=true,persistentBubbles=true,progress=true,countdownBubbles=true,pauseCountdown=true,addonVersion=true}}
 function API.IsReady() return ready and I.built and ns.db~=nil and true or false end
+-- 1.1.0: the release of BanzaiSland itself, for the BANZAI UI editions that ship it. `version` stays the
+-- extension API version (1): extensions check `API.version ~= 1`, so it must not become a release string.
+API.addonVersion=ns.VERSION
+function API.GetAddonVersion() return ns.VERSION end
+function API.IsAddonVersionAtLeast(v)
+    local c=ns.Guard and ns.Guard.CompareVersions(ns.VERSION,v)
+    return c~=nil and c>=0
+end
 -- the checks a registration goes through, without registering (also used to vet saved packages)
 local function Parse(id,metadata)
     if not Id(id) or not Fields(metadata,{apiVersion=true,name=true,audience=true,features=true,settings=true})

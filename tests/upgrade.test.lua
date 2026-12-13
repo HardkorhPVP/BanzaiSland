@@ -14,8 +14,8 @@ _G.BanzaiSlandDB = {
 _G.BanzaiSlandCharDB = { profile = "Retail" }
 local account = BanzaiSlandDB
 local character = BanzaiSlandCharDB
-T.noerror(function() WOW.Login() end, "1.0.1 loads existing final/retired font profiles")
-T.eq(ns.VERSION, "1.0.1", "candidate version")
+T.noerror(function() WOW.Login() end, "1.1.0 loads existing 1.0.1 final/retired font profiles")
+T.eq(ns.VERSION, "1.1.0", "candidate version")
 T.eq(BanzaiSlandDB, account, "account table retained")
 T.eq(BanzaiSlandCharDB, character, "character table retained")
 T.eq(BanzaiSlandDB.profiles, profiles, "profile table retained")
@@ -34,3 +34,14 @@ end
 T.eq(ns.Theme.BANZAI_DEFAULT_SCALE, 1.05, "default scale stays 105%")
 T.ok(BanzaiSlandAPI.HostsBanzaiLauncher(), "integrated launcher host retained")
 T.eq(#WOW.secureAttributeWrites, 0, "upgrade writes no secure attributes")
+-- 1.1.0: a 1.0.1 account gets the "now included in BANZAI UI" notice once; nothing else in its settings changes
+T.eq(account.lastVersion, "1.1.0", "upgrade remembers the version")
+T.eq(#WOW.PrintsMatching("replaced version"), 0, "an upgrade is not reported as a replacement")
+T.eq(account.bundleNotice, nil, "notice not yet seen")
+WOW.Step(1, 8)
+local notice = WOW.Frame("BanzaiSlandBundleNotice")
+T.ok(notice and notice:IsShown(), "upgrade shows the notice after login")
+notice.okay:Click()
+T.eq(account.bundleNotice, "1.1.0", "dismissal remembered on the account")
+T.eq(ns.db, profiles.Retail, "active profile still retained")
+T.eq(BanzaiSlandCharDB.profile, "Retail", "character profile retained")

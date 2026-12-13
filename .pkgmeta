@@ -4,6 +4,8 @@ ignore:
   - docs
   - release-notes
   - tests
+  - tools
+  - dist
   - CHANGES-FROM-ISLAND.md
   - LICENSE
   - NOTICE

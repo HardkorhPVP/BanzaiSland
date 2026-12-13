@@ -1319,6 +1319,9 @@ SlashCmdList.BANZAISLAND = function(msg)
     if msg == "status" or msg == "version" or msg == "ver" then
         -- BanzaiSland: version, client, theme and the duplicate guard in one line
         ns.Print(ns.Preview and ns.Preview.Status() or ("BanzaiSland " .. tostring(ns.VERSION)))
+    elseif msg == "notice" then
+        -- 1.1.0: show the "now included in BANZAI UI" notice again
+        if ns.Bundle then ns.Bundle.Show(true) end
     elseif msg == "preview" or msg == "previews" then
         ns.ToggleSettings(40)
     elseif msg:match("^preview%s+%S") then

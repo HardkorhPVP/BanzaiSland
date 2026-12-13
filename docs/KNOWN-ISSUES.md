@@ -1,11 +1,16 @@
 # Known issues
 
-Current as of BanzaiSland 1.0.1. This list is kept honest: if it is not here, we do not know about it - tell us ([SUPPORT.md](SUPPORT.md)).
+Current as of BanzaiSland 1.1.0. This list is kept honest: if it is not here, we do not know about it - tell us ([SUPPORT.md](SUPPORT.md)).
 
 ## Forever validation
 
 - The 1.0.1 Mainline dual-interface correction and complete final-font package passed final real-client Forever 1.60.1 validation. The published 1.0.0 package remains Retail-only and unchanged.
 - When upgrading the Forever development build, replace its addon folder rather than merging; otherwise retired font files can remain on disk.
+
+## Included in BANZAI UI (1.1.0)
+
+- **Same folder as the standalone.** BANZAI UI and the standalone download both install `BanzaiSland`; an addon manager keeps whichever was installed or updated last. Removing the standalone entry in a manager can delete that shared folder - update, reinstall or repair BANZAI UI to put it back. Settings are never affected.
+- **1.1.0 has not yet been run in a live client.** Its new parts (Interface 120107, the one-time notice window, the version guard) passed offline simulations on Retail and Forever only.
 
 ## Behaviour to know about
 
